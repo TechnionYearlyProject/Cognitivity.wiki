@@ -1,7 +1,11 @@
 1. Do we need to check the input in every question, or we should rely on the assumptions you gave us?
+
 2. Do you want the option of writing your own queries, or you have a predefined set of operations on the database?
+
 3. Do you want us to support the option of different quizes, or only one quiz with all of the questions?
+
 4. Do you want to add new questions to the system, or predefined questions?
+
 5a. Do you want a user management system?
 
 5b. Do you want us to support user access control to the tests? The meaning is to deny access for users to specific tests and allow access for other tests.
