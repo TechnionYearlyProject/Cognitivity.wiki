@@ -12,4 +12,4 @@ quizes, or should they have access to everything?
 10. What statistic operations should we implement on the data? How should we handle open questions' answers?
 11. What types of questions should we support (in the aspect of supporting different types of answers)? This is important, because once we define all of the types, you can't add new types without accessing the code.
 12. What the subject needs to see on the screen? One question at a time, all of the questions, timer for each question, timer for the entire quiz?
-# ## 13. The quizes can have different type of questions, or a single type?
+13. The quizes can have different type of questions, or a single type?
