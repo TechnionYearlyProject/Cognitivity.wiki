@@ -15,3 +15,5 @@ Guy and Peer: Defining the Classes that will be in the Database and the way that
 Daniel: Deploy an example for Rakefet with Mark and finish with Ophir the definition of the API of the services. Also, to create the structure of the client side and to upload it.
 
 When working on a task, each teammate needs to create an issue on Git that describes what he is working on. This will organize the work and what each teammate have done.
+
+In addition, each teammate will plan his work for the sesmester and divide it into issues on Git and the team needs to start working on a test plan, each teammate according to his part in the HLD.
