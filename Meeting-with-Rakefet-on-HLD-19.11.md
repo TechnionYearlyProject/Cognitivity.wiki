@@ -1,7 +1,7 @@
 Today we met with Rakefet to show her our progress so far and to overview the different parts of the HLD.
 We explained to Rakefet how we divided the work and how we divided the system. Each teammate explained in detail what was his role and what he searched about. 
 
-# Issues that Rakefet wants us to insure:
+# Issues that Rakefet wants us to ensure:
 
 1. At the meeting the question of the portability of Angular came up. Rakefet requested that we make a little demonstration, to demonstrate that a web application that was built with Angular is indeed compatible with all the platforms: different web broswers, Mac, Iphone, Android and so forth.
 
