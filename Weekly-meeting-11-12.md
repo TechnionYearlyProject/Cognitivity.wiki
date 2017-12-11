@@ -23,4 +23,4 @@ Continue work on the representation and design of the questions.
 ## General missions:
 
 - Update the HLD.
--Finish the Test Plan.
+- Finish the Test Plan.
