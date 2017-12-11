@@ -12,8 +12,8 @@ Finish the Angular course and work on the test plan.
 continue working on the Dashboard GUI components. Work on importing the HTTPS request to the server.
 ### Pe’er 
 Configuring the DB with the Hibernate components, along with configuring the repositories with the DB. Learn Spring.
-Ophir
-### Continue working  on the controller. Work on the services, and configuring the repositories with the DB. Write tests for the controllers.
+### Ophir
+Continue working  on the controller. Work on the services, and configuring the repositories with the DB. Write tests for the controllers.
 ### Guy 
 Work with Ophir on the Spring backend.
 ### Mark 
