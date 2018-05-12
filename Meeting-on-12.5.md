@@ -14,7 +14,7 @@ We created the following list of details that we should save. The meeting was co
 
 6. Save if the there was a distraction and the type of it.
 
-7.Save if there was a confidence bar.
+7. Save if there was a confidence bar.
 
 8. Save the details of the subject.
 
