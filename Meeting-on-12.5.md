@@ -14,9 +14,9 @@ We created the following list of details that we should save. The meeting was co
 
 6. Save if the there was a distraction and the type of it.
 
-8.Save if there was a confidence bar.
+7.Save if there was a confidence bar.
 
-7. Save the details of the subject.
+8. Save the details of the subject.
 
 The output will be on each test, so the user could analyse the answers of the whole test of all the subjects.
 
