@@ -8,6 +8,10 @@ consisting of many different technologies for the web-app, server and the databa
 * HTML 5. CSS.
 * Node.js.
 
+***
+
+***
+
 ## Frontend (Web Application) Technologies
 ### Bootstrap
 Bootstrap is an open source toolkit for developing with HTML, CSS, and JS. Quickly prototype your ideas or build your entire app with our Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful plugins built on jQuery. Bootstrap allows you to build responsive, mobile-first projects on the web.
@@ -139,3 +143,4 @@ There really is no fault with using the Hibernate service. Both it, and the JDBC
 
 ### Database Technologies
 In the project we are using MySQL Community Edition as our Database management system. MySQL Community Edition is an open source software (given with GPL license) it is known for its speed over other Database management systems and its simplicity, has GUI, and supports a wide range of languages.
+***
