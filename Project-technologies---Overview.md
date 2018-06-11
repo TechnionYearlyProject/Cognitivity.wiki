@@ -62,16 +62,23 @@ The first component that’s loaded is a default component called AppComponent (
 * TypeScript vs. JavaScript
 
 TypeScript is a superset of JavaScript, meaning TS provides additional functionality to JS. TS eventually compiles to JS, so you can write JS code in a TS file.
+
 **Pros**:
 
 •  	Provides optional static typing and static type checking, thus preventing errors in early development stages.
+
 •  	Added OOP principles and features – classes, interfaces, inheritance, private/public members, etc.
-•  	Easily understandable by javascript developers, especially by programmers who are familiar with OOP concepts.
+
+•  	Easily understandable by javascript developers, especially by programmers who are familiar with OOP 
+concepts.
+
 •  	Comfortable, modular and organized development for large projects.
+
 
 **Cons**:
 
 •  	Javascript’s cons, except the problems TS solves.
+
 
 
 
