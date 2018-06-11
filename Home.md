@@ -8,18 +8,18 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ## Structure And Logic Behind Cognitivity
 * [Cognitive Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test---Structure,-Logic-And-UI)
 * [Test Block](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Block---Structure,-Logic-And-UI)
-* [Test Questions]
-* [Time measuring]
-* [Distractions]
+* [Test Questions]()
+* [Time measuring]()
+* [Distractions]()
 
 ## Different Users
 * [Test Manager](https://github.com/TechnionYearlyProject/Cognitivity/wiki/System-User---The-Test-Manager)
-* [Test Subject]
+* [Test Subject](https://github.com/TechnionYearlyProject/Cognitivity/wiki/System-User---The-Test-Subject)
 
 
 ## User Manual - Test Manager
-* [Installation instructions]
-* [Administration]
-* [Creating a test]
-* [Manager test options]
-* [Test distribution]
+* [Installation instructions]()
+* [Administration]()
+* [Creating a test]()
+* [Manager test options]()
+* [Test distribution]()
