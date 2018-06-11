@@ -1,0 +1,1 @@
+[Getting started](https://github.com/TechnionYearlyProject/Cognitivity/wiki#getting-started)
