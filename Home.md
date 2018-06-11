@@ -6,8 +6,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Project technologies](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Project-technologies---Overview)
 
 ## Structure And Logic Behind Cognitivity
-* Cognitive Test
-* Test Block
+* [Cognitive Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test---Structure,-Logic-And-UI)
+* [Test Block](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Block---Structure,-Logic-And-UI)
 * Test Questions
 * Time measuring
 * Distractions
