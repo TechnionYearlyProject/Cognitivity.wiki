@@ -1,7 +1,7 @@
 Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a user manual guide, and a developer manual guide.
 
 ## Getting Started
-* What is Cognitivity?
+* [What is Cognitivity](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity---Overview)
 * Who is our client?
 * Project technologies
 
