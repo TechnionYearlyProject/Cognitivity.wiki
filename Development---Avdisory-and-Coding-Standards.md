@@ -15,6 +15,8 @@ The Cognitivity team highly advises new developers to use the same awesome devel
 * Visual studio code/Jetbrains IDE (IntelliJ, WebStorm...) for the client side programming.
 
 
+***
+
 ## Coding Standards:
 The team was divided into two sub groups - Backend team and Frontend team.
 Each team had their own coding standards (different programming languages, different habits).
