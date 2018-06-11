@@ -1,0 +1,1 @@
+[Structure And Logic](https://github.com/TechnionYearlyProject/Cognitivity/wiki#structure-and-logic-behind-cognitivity)
