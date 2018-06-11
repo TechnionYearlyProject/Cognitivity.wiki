@@ -11,7 +11,7 @@ The Cognitivity team highly advises new developers to use the same awesome devel
 * Postman for mocking http requests for testing the system services.
 * Spring Testing Framework + JUnit for building unit and integration tests for the backend services.
 
-## Frontend Tools:
+### Frontend Tools:
 * Visual studio code/Jetbrains IDE (IntelliJ, WebStorm...) for the client side programming.
 
 
