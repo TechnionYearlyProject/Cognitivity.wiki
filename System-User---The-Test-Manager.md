@@ -2,4 +2,4 @@ The test manager, as defined by the system, has the ability to log in, create te
 
 The web application allows for a test manager to log in into their account and into the web-site's main component - the dashboard.
 
-The test managers in our system are Rakefet (out [client](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Out-client---Rakefet-Ackerman)) and all the students and people that she gives manager access to (for their researches as-well)
+The test managers in our system are Rakefet (our [client](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Out-client---Rakefet-Ackerman)) and all the students and people that she gives manager access to (for their researches as-well)
