@@ -9,8 +9,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Cognitive Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test---Structure,-Logic-And-UI)
 * [Test Block](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Block---Structure,-Logic-And-UI)
 * [Test Questions]()
-* [Time Measuring]()
-* [Distractions]()
+* [Time Measuring]() - Will fill in when its done
+* [Distractions]() - Will fill in when its done
 
 ## Different Users
 * [Test Manager](https://github.com/TechnionYearlyProject/Cognitivity/wiki/System-User---The-Test-Manager)
@@ -18,8 +18,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 
 ## User Manual - Test Manager
-* [Installation Instructions]()
-* [Administration]()
+* [Installation Instructions]() - Will fill in when its deployed
+* [Administration]() - Will fill in when we talk about administration and managers
 * [Creating a Test]()
 * [Manager Test Options]()
 * [Test Distribution]()
@@ -33,5 +33,5 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 * [Installation Instructions]()
 * [Backend Development]()
-* [Frontend Development]()
+* [Frontend Development]() - fill in by frontend team
 * [Database Expansion]()
