@@ -1,23 +1,23 @@
 Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a user manual guide, and a developer manual guide.
 
-# Getting Started
+## Getting Started
 * What is Cognitivity?
 * Who is our client?
 * Project technologies
 
-# Structure And Logic Behind Cognitivity
+## Structure And Logic Behind Cognitivity
 * Cognitive Test
 * Test Block
 * Test Questions
 * Time measuring
 * Distractions
 
-# Different Users
+## Different Users
 * Test Manager
 * Test Subject
 
 
-# User Manual - Test Manager
+## User Manual - Test Manager
 * Installation instructions
 * Administration
 * Creating a test
