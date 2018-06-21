@@ -21,8 +21,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Installation Instructions]() - fill in by referring to website
 * [Administration]() - Will fill in when we talk about administration and managers
 * [Creating a Test]() - fill in by front end team
-* [Manager Test Options]()
-* [Test Distribution]()
+* [Manager Test Options]() - fill in by front end team - create, edit, delete, and so on
+* [Test Distribution]() - fill in by front end team, talk about the mechanism in short
 
 
 ## Developer Manual
