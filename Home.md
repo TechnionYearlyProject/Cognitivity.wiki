@@ -50,3 +50,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Backend Deployment](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure)
 * [Database Deployment]() - fill in by guy
 * [Website Deployment]() - fill in by mark
+
+***
+
+## Azure
+* [Using Azure](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Azure-in-Cognitivity)
