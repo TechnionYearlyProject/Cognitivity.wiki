@@ -53,7 +53,7 @@ And so, a common, generic test of this type would be:
 For example: an actual test method from an integration test class.
 
 `
-
+in CognitiviteTestResourceIntegrationTest.java:
 
 
 @Test public void testSaveCognitiveTestWithoutQuestionsAndBlocks() throws Exception {
