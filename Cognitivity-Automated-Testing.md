@@ -53,10 +53,12 @@ And so, a common, generic test of this type would be:
 For example: an actual test method from an integration test class.
 
 `
-in CognitiviteTestResourceIntegrationTest.java:
+In CognitiviteTestResourceIntegrationTest.java;
 
 
-@Test public void testSaveCognitiveTestWithoutQuestionsAndBlocks() throws Exception {
+@Test
+
+public void testSaveCognitiveTestWithoutQuestionsAndBlocks() throws Exception {
 
         // In order to save test, must save manager first.
         manager = createTestManager(1L, "email6");
