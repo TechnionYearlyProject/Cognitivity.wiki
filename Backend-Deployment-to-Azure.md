@@ -22,7 +22,7 @@ These changes are depicted in the following gif (only commenting out a few lines
 
 ***
 
-After this small change, you can now deploy the backend of this project to azure by defining the web app service you want to use (from within intelliJ, via the Azure toolkit). After that, the deployment process will run and at the end, you should see something similar to this:
+After this small change, you can now deploy the backend of this project to azure by defining the web app service you want to use (from within intelliJ, via the Azure toolkit). After that, the deployment process will run and at the end, you should see something similar to this: ![](images/deployed_successfully.png)
 
 ***
 
