@@ -41,7 +41,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ### Testing
 * [Automated Testing]()
 * [User Acceptance Testing]()
-* [Continuous integration]()
+* [Continuous integration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Continuous-Integration)
 * [Code Coverage]()
 
 ***
