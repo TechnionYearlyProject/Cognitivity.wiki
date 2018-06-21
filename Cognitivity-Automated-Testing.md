@@ -28,6 +28,11 @@ This layer is called by the controller layer. We wanted to make sure that the lo
 In a similar way to the first layer, this second layer was tested by mocking the third and bottom layer of the data access objects, and making sure the results of the service methods were as expected.
 
 ### Data Access Objects (DAO) Testing
+These objects are the third and final layer of the application's logic. They represent the [ORM](https://en.wikipedia.org/wiki/Object-relational_mapping) mapping between the database's tables (represented in software by the Data Entities and Data Transfer Objects) and Java objects.
+
+It is extremely important to test these classes since we want to make absolutely sure that the SQL and Database access queries are executed correctly, and provide exactly what we want them to.
+
+And so, in order to test these classes, no mocks took part, and the data access was managed between the program and a local live mysql database (either by using the actual [software](https://www.mysql.com/) or by using a wrapper [docker client](https://www.docker.com/)). Guide for using docker for the testing: []().
 
 ### Data Transfer Objects
 
