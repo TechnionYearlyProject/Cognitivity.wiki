@@ -1,5 +1,5 @@
 ## Version Control and Project Management:
-The entire work is managed on GitHub. We highly recommend developers to learn git, which goes with GitHub to the highest level.
+The entire work is managed on GitHub. We highly recommend developers to learn git vcs, which obviously work very good with GitHub.
 
 
 ## Development Tools:
