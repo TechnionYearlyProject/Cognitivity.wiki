@@ -67,6 +67,10 @@ Tests are defined as 'ignored' by annotating them in the code (the entire test c
 
 All other tests are okay to run since they dont have dependencies.
 
+And still, the DAO and integration tests are okay for running locally, with a database live.
+
+So, in order to run these tests, just create a database locally, as explained [here](), and run the tests normally, as you would the other tests with no dependencies.
+
 ***
 
 ### About Maven
