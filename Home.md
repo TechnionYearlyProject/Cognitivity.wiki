@@ -8,7 +8,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ## Structure And Logic Behind Cognitivity
 * [Cognitive Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test---Structure,-Logic-And-UI)
 * [Test Block](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Block---Structure,-Logic-And-UI)
-* [Test Questions]()
+* [Test Questions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Question---Structure,-Logic-And-UI)
 * [Time Measuring]() - fill in by ben
 * [Distractions]() - fill in by ben
 
