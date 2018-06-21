@@ -8,9 +8,9 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ## Structure And Logic Behind Cognitivity
 * [Cognitive Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test---Structure,-Logic-And-UI)
 * [Test Block](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Block---Structure,-Logic-And-UI)
-* [Test Questions]()
-* [Time Measuring]() - Will fill in when its done
-* [Distractions]() - Will fill in when its done
+* [Test Questions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Question---Structure,-Logic-And-UI)
+* [Time Measuring]() - fill in by ben
+* [Distractions]() - fill in by ben
 
 ## Different Users
 * [Test Manager](https://github.com/TechnionYearlyProject/Cognitivity/wiki/System-User---The-Test-Manager)
@@ -18,33 +18,35 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 
 ## User Manual - Test Manager
-* [Installation Instructions]() - Will fill in when its deployed
+* [Installation Instructions]() - fill in by referring to website
 * [Administration]() - Will fill in when we talk about administration and managers
-* [Creating a Test]()
-* [Manager Test Options]()
-* [Test Distribution]()
+* [Creating a Test]() - fill in by front end team
+* [Manager Test Options]() - fill in by front end team - create, edit, delete, and so on
+* [Test Distribution]() - fill in by front end team, talk about the mechanism in short
 
 
 ## Developer Manual
-* [Joining the Development Team]()
+* [Joining the Development Team]() - done by ophir
 * [Advisory and Standards](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Development---Advisory-and-Coding-Standards)
 
 ***
 
-* [Installation Instructions]()
-* [Backend Development]()
+* [Installation Instructions]() - done by ophir
+* [Backend Development]() - done by backend team (guy, peer and ophir)
 * [Frontend Development]() - fill in by frontend team
-* [Database Expansion]()
+* [Database Expansion]() - done by backend team (guy, peer and ophir)
 
 ***
 
 ### Testing
-* [Automated Testing]()
-* [User Acceptance Testing]()
+* [Automated Testing]() - done by ophir
+* [User Acceptance Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-User-Acceptance-Testing) - fill in by front end team
+* [Continuous integration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Continuous-Integration)
+* [Code Coverage](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Code-Coverage)
 
 ***
 
 ### Deployment
-* [Backend Deployment]()
-* [Database Deployment]()
-* [Website Deployment]()
+* [Backend Deployment](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure)
+* [Database Deployment]() - fill in by guy
+* [Website Deployment]() - fill in by mark
