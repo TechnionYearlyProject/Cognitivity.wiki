@@ -1,0 +1,2 @@
+This section describes the process of deploying the backend system to the Azure service.
+Note: The project is not always deployed and running in Azure. It is hosted on the server of the Industrial Engineering faculty in the Technion, along with other system components.
