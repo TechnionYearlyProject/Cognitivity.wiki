@@ -26,23 +26,23 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 
 ## Developer Manual
-* [Joining the Development Team]()
+* [Joining the Development Team]() - done by ophir
 * [Advisory and Standards](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Development---Advisory-and-Coding-Standards)
 
 ***
 
-* [Installation Instructions]()
-* [Backend Development]()
+* [Installation Instructions]() - done by ophir
+* [Backend Development]() - done by backend team (guy, peer and ophir)
 * [Frontend Development]() - fill in by frontend team
-* [Database Expansion]()
+* [Database Expansion]() - done by backend team (guy, peer and ophir)
 
 ***
 
 ### Testing
-* [Automated Testing]()
+* [Automated Testing]() - done by ophir
 * [User Acceptance Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-User-Acceptance-Testing) - fill in by front end team
 * [Continuous integration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Continuous-Integration)
-* [Code Coverage]()
+* [Code Coverage](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Code-Coverage)
 
 ***
 
