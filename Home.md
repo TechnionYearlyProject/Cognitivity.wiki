@@ -35,3 +35,14 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Backend Development]()
 * [Frontend Development]() - fill in by frontend team
 * [Database Expansion]()
+
+***
+
+### Testing
+* [Automated Testing]()
+* [User Acceptance Testing]()
+
+### Deployment
+* [Backend Deployment]()
+* [Database Deployment]()
+* [Website Deployment]()
