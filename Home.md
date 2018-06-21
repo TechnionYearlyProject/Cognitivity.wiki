@@ -45,6 +45,6 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ***
 
 ### Deployment
-* [Backend Deployment]()
+* [Backend Deployment](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure)
 * [Database Deployment]()
 * [Website Deployment]()
