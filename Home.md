@@ -9,8 +9,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Cognitive Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test---Structure,-Logic-And-UI)
 * [Test Block](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Block---Structure,-Logic-And-UI)
 * [Test Questions]()
-* [Time Measuring]() - Will fill in when its done
-* [Distractions]() - Will fill in when its done
+* [Time Measuring]() - fill in by ben
+* [Distractions]() - fill in by ben
 
 ## Different Users
 * [Test Manager](https://github.com/TechnionYearlyProject/Cognitivity/wiki/System-User---The-Test-Manager)
@@ -18,9 +18,9 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 
 ## User Manual - Test Manager
-* [Installation Instructions]() - Will fill in when its deployed
+* [Installation Instructions]() - fill in by referring to website
 * [Administration]() - Will fill in when we talk about administration and managers
-* [Creating a Test]()
+* [Creating a Test]() - fill in by front end team
 * [Manager Test Options]()
 * [Test Distribution]()
 
@@ -40,7 +40,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 ### Testing
 * [Automated Testing]()
-* [User Acceptance Testing]()
+* [User Acceptance Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-User-Acceptance-Testing) - fill in by front end team
 * [Continuous integration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Continuous-Integration)
 * [Code Coverage]()
 
@@ -48,5 +48,5 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 ### Deployment
 * [Backend Deployment](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure)
-* [Database Deployment]()
-* [Website Deployment]()
+* [Database Deployment]() - fill in by guy
+* [Website Deployment]() - fill in by mark
