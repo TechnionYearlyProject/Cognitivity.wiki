@@ -26,7 +26,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 
 ## Developer Manual
-* [Joining the Development Team]() - done by ophir
+* [Joining the Development Team](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Joining-The-Development-Team)
 * [Advisory and Standards](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Development---Advisory-and-Coding-Standards)
 
 ***
