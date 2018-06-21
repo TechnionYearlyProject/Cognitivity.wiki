@@ -8,4 +8,4 @@ In order to create a webapp service in azure, please refer to the following Micr
 
 The deployment process itself was handled very easily using Azure Toolkit For IntelliJ (install [here](https://plugins.jetbrains.com/plugin/8053-azure-toolkit-for-intellij), or from within intelliJ itself, following [this](https://docs.microsoft.com/en-us/java/azure/intellij/azure-toolkit-for-intellij-installation) guide).
 
-After installing the toolkit plugin, there should now be a small icon for Azure in the project's description, with a "Run on Web App" option
+After installing the toolkit plugin, there should now be a small icon for Azure in the project's description, with a "Run on Web App" option: ![](images/run-on-web-app-menu.png)
