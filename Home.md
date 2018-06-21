@@ -41,6 +41,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ### Testing
 * [Automated Testing]()
 * [User Acceptance Testing]()
+* [Continuous integration]()
+* [Code Coverage]()
 
 ***
 
@@ -48,9 +50,3 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Backend Deployment](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure)
 * [Database Deployment]()
 * [Website Deployment]()
-
-***
-
-### Continuous Integration and Code Coverage
-* [Continuous integration]()
-* [Code Coverage]()
