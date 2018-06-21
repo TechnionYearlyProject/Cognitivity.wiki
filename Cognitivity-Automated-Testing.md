@@ -58,6 +58,15 @@ For example: an actual test method from an integration test class.
 ### Running Automated Tests:
 In order to run the automated tests, we again recommend using IntelliJ for that, since running JUnit unit tests is a very simple and intuitive, maven integrated process, as described [here](https://dzone.com/articles/unit-testing-w-junit-using-maven-and-intellij-pt1).
 
+### Which Tests To Run And How:
+Some of the automated tests are unit tests, as stated, and some have dependencies (DAO tests and integration tests) - the live MySQL database.
+
+Its not possible to fulfill these dependencies when building and testing the project in the CI platform, and its not wise. So, the tests with dependencies are to be ignored when uploading them GitHub (and subsequently to Travis CI).
+
+Tests are defined as 'ignored' by annotating them in the code (the entire test class or each individual test method) with the @Ignore annotation.
+
+All other tests are okay to run since they dont have dependencies.
+
 ***
 
 ### About Maven
