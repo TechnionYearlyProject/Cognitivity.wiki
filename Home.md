@@ -42,6 +42,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Automated Testing]()
 * [User Acceptance Testing]()
 
+***
+
 ### Deployment
 * [Backend Deployment]()
 * [Database Deployment]()
