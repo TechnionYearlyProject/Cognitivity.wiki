@@ -1,0 +1,1 @@
+[UAT](https://searchsoftwarequality.techtarget.com/definition/user-acceptance-testing-UAT)
