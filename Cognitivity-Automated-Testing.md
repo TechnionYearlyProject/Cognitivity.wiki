@@ -53,6 +53,24 @@ And so, a common, generic test of this type would be:
 For example: an actual test method from an integration test class.
 ![](images/integ_test.png)
 
+***
+
+### Running Automated Tests:
+In order to run the automated tests, we again recommend using IntelliJ for that, since running JUnit unit tests is a very simple and intuitive, maven integrated process, as described [here](https://dzone.com/articles/unit-testing-w-junit-using-maven-and-intellij-pt1).
+
+***
+
+### About Maven
+Maven is a build tool for Java and is used to build the Cognitivity Application.
+
+Maven also offers a way to test our project in a convenient fashion from within intelliJ or from the command line. Since the CI platform builds and tests the project with a specific Code Coverage tool called [Cobertura](http://cobertura.github.io/cobertura/), it is highly recommended to test the project by using the following maven command:
+
+mvn clean cobertura:cobertura
+
+The command output is as follows:![](images/cobertura.png)
+
+***
+
 ### References
 * [Unit Testing](https://en.wikipedia.org/wiki/Unit_testing)
 * [Integration Testing](https://en.wikipedia.org/wiki/Integration_testing)
