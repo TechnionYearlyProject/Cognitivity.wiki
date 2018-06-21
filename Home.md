@@ -54,4 +54,4 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ***
 
 ## Azure
-* [Using Azure](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Azure-in-Cognitivity) - fill in website deployment link and database deployment link (mark and guy)
+* [Using Azure](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Azure-in-Cognitivity) - fill in website deployment link and database deployment link (mark and guy) and test distribution in the frontend (by mark)
