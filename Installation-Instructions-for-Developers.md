@@ -8,4 +8,5 @@ As written in [this](https://github.com/TechnionYearlyProject/Cognitivity/wiki/D
 * [Docker](https://docs.docker.com/install/)
 * [Azure Toolkit For IntelliJ](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure)
 
-After installing these, you can start by cloning our [repo](https://github.com/TechnionYearlyProject/Cognitivity)
+After installing these, you can start by cloning our [repo](https://github.com/TechnionYearlyProject/Cognitivity):
+![](images/cloned_repo.png)
