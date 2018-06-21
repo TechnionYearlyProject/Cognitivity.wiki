@@ -18,7 +18,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 
 ## User Manual - Test Manager
-* [Installation Instructions]() - fill in by referring to website
+* [Installation Instructions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Installation-Instructions-for-Users) - fill in website address in brackets!
 * [Administration]() - Will fill in when we talk about administration and managers
 * [Creating a Test]() - fill in by front end team
 * [Manager Test Options]() - fill in by front end team - create, edit, delete, and so on
@@ -26,7 +26,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 
 ## Developer Manual
-* [Joining the Development Team]() - done by ophir
+* [Joining the Development Team](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Joining-The-Development-Team)
 * [Advisory and Standards](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Development---Advisory-and-Coding-Standards)
 
 ***
@@ -39,7 +39,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ***
 
 ### Testing
-* [Automated Testing]() - done by ophir
+* [Automated Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Automated-Testing)
 * [User Acceptance Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-User-Acceptance-Testing) - fill in by front end team
 * [Continuous integration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Continuous-Integration)
 * [Code Coverage](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Code-Coverage)

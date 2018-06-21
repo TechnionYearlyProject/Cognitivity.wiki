@@ -51,49 +51,7 @@ And so, a common, generic test of this type would be:
 * Clean the environment and the database for the next tests.
 
 For example: an actual test method from an integration test class.
-
-`
-In CognitiviteTestResourceIntegrationTest.java;
-
-
-@Test
-
-public void testSaveCognitiveTestWithoutQuestionsAndBlocks() throws Exception {
-
-        // In order to save test, must save manager first.
-        manager = createTestManager(1L, "email6");
-        long managerId = saveTestManager(manager, objectMapper, testManagerMvc);
-
-        TestWrapper testWrapper = createCognitiveTestWrapper(false, managerId);
-        // Calling saveCognitiveTest. This should save it in the database.
-        String testId = String.valueOf(gson.fromJson(
-                cognitiveTestMvc.perform(post("/tests/saveCognitiveTest")
-                        .contentType(TestUtil.APPLICATION_JSON_UTF8)
-                        .content(objectMapper.writeValueAsBytes(testWrapper)))
-                        .andExpect(status().isOk())
-                        .andReturn().getResponse().getContentAsString(),
-                TestWrapper.class).getId());
-
-        // Test is saved. Try find it in the database...
-        cognitiveTestMvc.perform((get("/tests/findTestsForTestManagerWithoutQuestions"))
-                .param("managerId", String.valueOf(managerId)))
-                .andExpect(status().isOk())
-                .andExpect(content().contentType(TestUtil.APPLICATION_JSON_UTF8))
-                .andExpect(jsonPath("$[0].id", is(Integer.valueOf(testId))))
-                .andExpect(jsonPath("$[0].name", is("test")))
-                .andExpect(jsonPath("$[0].numberOfQuestions", is(2)))
-                .andExpect(jsonPath("$[0].notes", is("notes")))
-                .andExpect(jsonPath("$[0].project", is("project")));
-
-        // Finally delete the test
-        cognitiveTestMvc.perform(delete("/tests/deleteCognitiveTest")
-                .param("testId", testId))
-                .andExpect(status().isOk());
-
-        // Deleting test manager
-        deleteTestManager(String.valueOf(managerId), objectMapper, testManagerMvc);
-    }`
-
+![](images/integ_test.png)
 
 ### References
 * [Unit Testing](https://en.wikipedia.org/wiki/Unit_testing)
