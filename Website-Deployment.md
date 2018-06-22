@@ -1,5 +1,7 @@
 As stated in the previous sections, the deployment is being done using Azure. This guide explains how to do in a few steps the deployment of the Front-End.
 
+To deploy the Fron-End on Azure we need to start by openning new web-app. This web app will contain the URL for the website.
+
 As explained in the section about the [technologies](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Project-technologies---Overview) our Front-End technology is Angular, so the deployment should be accordingly. 
 
 The first step is to build the project. The build is being done by Angular CLI (the command line of Angular).
