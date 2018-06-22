@@ -26,6 +26,6 @@ _Changes in the create-question.component.ts file:_
 1. Import the object that represent the new type of question, and the class of the create-my-question component that the 
    user already build. (search for the expression 'Import Mark') The line needs to be in the following format:
  
-   ![](images/import.PNG)
+   ![](images/import.png)
 
 
