@@ -28,4 +28,10 @@ _Changes in the create-question.component.ts file:_
  
    ![](images/import.png)
 
+2. The user need to insert the directive @ViewChild. (search for the expression 'ViewChild Directive Mark')
+   The line needs to be in the following format:
+   ![](images/view_child.png)
+
+
+
 
