@@ -10,7 +10,7 @@ The Cognitivity Project uses Azure's services and resources in many ways:
 ## Application Deployment:
 
 ### Frontend Deployment:
-The website is deployed on a webapp service in Azure, as detailed [here]().
+The website is deployed on a webapp service in Azure, as detailed [here](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Website-Deployment).
 
 ### Backend Deployment:
 The Backend is deployed on a webapp service in Azure, as detailed [here](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure).
