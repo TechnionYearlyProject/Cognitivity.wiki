@@ -54,7 +54,7 @@ _Changes in the create-question.component.ts file:_
     After the user filled it we want to pass it on. 
     This example shows how this is being done on the drill down question: 
     
-    ![](images/on_submit.PNG)
+    ![](images/on_submit.png)
 
 This concludes the changes that are need to be done on the .ts file.
 
