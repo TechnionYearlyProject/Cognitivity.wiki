@@ -33,7 +33,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 * [Installation Instructions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Installation-Instructions-for-Developers)
 * [Backend Development](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Development) - done by backend team (guy, peer and ophir)
-* [Frontend Development]() - fill in by frontend team
+* [Frontend Development](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Front-End-Development) - fill in by frontend team
 * [Database Creation & Expansion]() - done by backend team (guy, peer and ophir)
 
 ***
