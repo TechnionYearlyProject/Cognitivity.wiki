@@ -28,4 +28,20 @@ Logs should be the main go-to for every developer facing a problem/bug in the sy
 ### The Data Access Object Layer:
 This layer is the bottom-most layer of the server.
 It represents the ORM implementation of our data.
-It consists of several classes, annotated with @Repository annotation for injection, for each resource we support, or will support, in the database. The classes represent, in Java code, the structure of the resources, and they offer
+It consists of several classes, annotated with @Repository annotation for injection, for each resource we support, or will support, in the database. The classes represent, in Java code, the structure of the resources, and they offer an interface to use from the service layer in order to execute queries on the database.
+
+***
+
+## Expanding The Backend:
+In order to expand the backend by adding a new or extending an existing service, one should following steps:
+* Define the proper data in the databases in the database.sql file of the project.
+* Implement the corresponding entity classes for the new data, place these in the entities package.
+* Define the business logic of the service (on paper).
+* Implement the corresponding dao classes for the new database access. Place these classes in the dao package.
+* Implement the corresponding service class for the new service. This class should be placed in the service package. This class should use the database access methods defined in the dao classes described earlier.
+* Implement the corresponding controller class for the new entry point of the new service. This class should use the service methods defined earlier. Place this class in the controller package.
+* Test each layer of the expansion - controllers, services, daos, entities, integration testing.
+* Make sure the build passes and code coverage is at-least 85%.
+
+* Remember to update all the dependencies and to deploy the updated logic.
+
