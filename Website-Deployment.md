@@ -16,6 +16,6 @@ After the build is done successfully, there will be created a dist folder inside
 ![](images/dist_folder.PNG)
 
 Now, we want to upload the code in Azure. To do that, we currently have the website in local git repository on the Azure. 
-The [git repository](https://markerlich@cognitivitywebsite.scm.azurewebsites.net:443/CognitivityWebSite.git)
+The git repository is: https://markerlich@cognitivitywebsite.scm.azurewebsites.net:443/CognitivityWebSite.git
 
 We want to update the code in the repository on Azure. We will clone the repository on a directory on our file system and then replace the content of the dist folder in the result of the latest build result. After we will update the content of the repository by pushing it we will get our website deployed in the [url](https://cognitivitywebsite.azurewebsites.net)
