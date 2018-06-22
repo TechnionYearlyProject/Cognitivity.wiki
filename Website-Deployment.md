@@ -6,3 +6,7 @@ The first step is to build the project. The build is being done by Angular CLI (
 The build is being done from the src directory. To enter this directory we should go in the following path:
 
 ![](images/path.PNG)
+
+After that we will build the project using the following command:
+
+![](images/build.PNG)
