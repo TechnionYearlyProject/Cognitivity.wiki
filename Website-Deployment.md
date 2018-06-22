@@ -13,4 +13,4 @@ After that we will build the project using the following command 'ng build --pro
 
 After the build is done successfully, there will be created a dist folder inside the client directory. This folder will hold the the compiled Front-End code. The folder is in the following structure:
 
-![](images/dist_filder.PNG)
+![](images/dist_folder.PNG)
