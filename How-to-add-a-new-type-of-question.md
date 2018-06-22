@@ -47,14 +47,14 @@ _Changes in the create-question.component.ts file:_
 4.  Add a method for assuring the type of the question, will be understood later on. Search for the expression 
     'didChoseMyType Mark' The lines that are needed to be insert are in the following format:
      
-    ![](images/assure_type.png)
+    ![](images/assure_type.PNG)
 
 5.  Add to the method onSubmit a brunch that fills the object that will be saved in the test. In the create-question there 
     is an object that is called question_object. This object is passed on to the caller of the create-question component. 
     After the user filled it we want to pass it on. 
     This example shows how this is being done on the drill down question: 
     
-    ![](images/on_submit.png)
+    ![](images/on_submit.PNG)
 
 This concludes the changes that are need to be done on the .ts file.
 
