@@ -4,4 +4,5 @@ As explained in the section about the [technologies](https://github.com/Technion
 
 The first step is to build the project. The build is being done by Angular CLI (the command line of Angular).
 The build is being done from the src directory. To enter this directory we should go in the following path:
+
 ![](images/path.PNG)
