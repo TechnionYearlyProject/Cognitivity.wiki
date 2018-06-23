@@ -22,7 +22,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Administration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Administration-in-Cognitivity)
 * [Creating a Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Creating-a-test)
 * [Manager Test Options](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Manager-Test-Options)
-* [Test Distribution](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Distribution) - add image of "send images" screen
+* [Test Distribution](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Distribution)
 
 
 ## Developer Manual
