@@ -18,7 +18,8 @@ After installing the toolkit plugin, there should now be a small icon for Azure 
 
 Before deploying, some changes need to be made in the pom.xml of the 'code' section of the project. These changes are due to the structure of the project, causing the deployment to succeed, but not handle requests since Request Timeout (HTTP 500) response is returned.
 
-These changes are depicted in the following gif (only commenting out a few lines):![](images/deploy_change_to_pom.xml.gif)
+These changes are depicted in the following gif (removing comments from a few lines of code):
+![](images/parent_change.gif)
 
 ***
 
