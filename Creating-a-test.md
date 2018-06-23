@@ -4,7 +4,7 @@ When creating a test the manager _must_ provide a unique name for the test.
 
 Optional fields includes the name of the project the test belongs to, and different notes that might be specific for the test.
 
-![](images/test_related_information.PNG)
+![Unique test information](images/test_related_information.PNG)
 
 ## Uploading features
 
@@ -14,11 +14,17 @@ This can be done by using the _Upload Test_ button, selecting a test using a des
 
 In addition to importing a whole test, the manager can choose to import blocks from existing tests and use them as part of his new test.
 
+![Uploading a selected test](images/upload_test_and_block.PNG)
+
+![Importing block from other tests](images/block_import.PNG)
+
 ## Creating blocks
 
 The manager can add as many blocks as he'd like by simple using the _Create new block_ button.
 
 Each block can contains up to 10 different tags to help the manager provide information about the block's content.
+
+![Creating a block](images/creating_block.PNG)
 
 ## Creating questions
 
@@ -28,6 +34,8 @@ The question creation screen provides the manager the ability to choose the type
 
 Using the designated checkbox the manager can choose to enable or disable the _timer distractions_. 
 When enabling the distraction the manager must also insert the countdown time limit and use the _Submit_ button to successfully set the distraction's configuration.
+
+![Question creation screen](images/creating_question.PNG)
 
 ## Multiple choice question
 
@@ -41,11 +49,17 @@ Along with the mandatory position selection for the question's text, the manager
 
 In addition to adding the question's answers the test manager is able to select a single answer that will be marked as the "right answer", which will later be used when reviewing the test results, allowing to see if the subject chose the "right answer".
 
+![Multiple choice question's text locations](images/multiple_choice_answers_location.PNG)
+
+![Multiple choice answers matrix](images/multiple_choice_matrix.PNG)
+
 ## Rating question
 
 Rating question lets the test manager to choose up to 15 possible answer options to present to the subject.
 
 For example - if the manager chose 5 as the maximal bound for the answers then the subject will be presented with the answers options 1,2,3,4,5.
+
+![Rating question bound](images/rating_question.PNG)
 
 ## Open text question
 
@@ -57,6 +71,8 @@ The manager might also define a "correct answer" which will later be used when r
 
 In order to efficiently use the drill down question, the test manager can define any number of _main answers_. 
 for each _main answer_ it's possible to add a _secondary question_ that'll contains it's own new question text and list of answers.
+
+![Drilldown question construction](images/Drilldown_question.PNG)
 
 ## Block's and question's order
 
