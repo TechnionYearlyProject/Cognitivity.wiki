@@ -40,7 +40,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 ### Testing
 * [Automated Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Automated-Testing) - fill in "Database Creation & Expansion" guide link - guy
-* [User Acceptance Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-User-Acceptance-Testing)
+* [User Acceptance Testing]https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-User-Acceptance-Testing-%5BUATs%5D)
 * [Continuous integration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Continuous-Integration)
 * [Code Coverage](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Code-Coverage) - fill in UAT explanation page link
 
