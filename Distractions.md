@@ -3,6 +3,7 @@ Cognitivity allows the test manager to test the subject different reactions to q
 Our current and most efficient distraction option includes setting a timer that will also be presented to the subject.
 
 **Setting a timer for a question** 
+
 When creating a question, the test manager can decide (Using the dedicated checkbox) if he'd like to present the subject with a timer distraction during this specific question.
 
 When marking the checkbox the test manager should also be inserting the desired time which will be initialized in the timer.
