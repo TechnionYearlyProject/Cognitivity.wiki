@@ -9,8 +9,8 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Cognitive Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test---Structure,-Logic-And-UI)
 * [Test Block](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Block---Structure,-Logic-And-UI)
 * [Test Questions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Question---Structure,-Logic-And-UI)
-* [Time Measuring]() - fill in by ben
-* [Distractions]() - fill in by ben
+* [Time Measuring](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Time-Measuring)
+* [Distractions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Distractions)
 
 ## Different Users
 * [Test Manager](https://github.com/TechnionYearlyProject/Cognitivity/wiki/System-User---The-Test-Manager)
@@ -19,28 +19,28 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 
 ## User Manual - Test Manager
 * [Installation Instructions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Installation-Instructions-for-Users) - fill in website address in brackets!
-* [Administration]() - Will fill in when we talk about administration and managers
-* [Creating a Test]() - fill in by front end team
+* [Administration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Administration-in-Cognitivity)
+* [Creating a Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Creating-a-test)
 * [Manager Test Options]() - fill in by front end team - create, edit, delete, and so on
 * [Test Distribution]() - fill in by front end team, talk about the mechanism in short
 
 
 ## Developer Manual
 * [Joining the Development Team](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Joining-The-Development-Team)
-* [Advisory and Standards](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Development---Advisory-and-Coding-Standards)
+* [Advisory and Standards](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Development---Advisory-and-Coding-Standards) - fill in coding standards for frontend
 
 ***
 
 * [Installation Instructions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Installation-Instructions-for-Developers)
-* [Backend Development]() - done by backend team (guy, peer and ophir)
-* [Frontend Development]() - fill in by frontend team
-* [Database Expansion]() - done by backend team (guy, peer and ophir)
+* [Backend Development](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Development)
+* [Frontend Development](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Front-End-Development) - fill in by frontend team
+* [Database Creation & Expansion]() - done by backend team (guy, peer and ophir)
 
 ***
 
 ### Testing
-* [Automated Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Automated-Testing)
-* [User Acceptance Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-User-Acceptance-Testing) - fill in by front end team
+* [Automated Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Automated-Testing) - fill in "Database Creation & Expansion" guide link - guy
+* [User Acceptance Testing](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-User-Acceptance-Testing-(UATs))
 * [Continuous integration](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Continuous-Integration)
 * [Code Coverage](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitivity-Code-Coverage)
 
@@ -49,4 +49,9 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 ### Deployment
 * [Backend Deployment](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure)
 * [Database Deployment]() - fill in by guy
-* [Website Deployment]() - fill in by mark
+* [Website Deployment](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Website-Deployment)
+
+***
+
+## Azure
+* [Using Azure](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Azure-in-Cognitivity) - fill in website deployment link and database deployment link (mark and guy) and test distribution in the frontend (by mark)

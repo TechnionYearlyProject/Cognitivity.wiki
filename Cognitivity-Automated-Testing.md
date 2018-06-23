@@ -53,6 +53,37 @@ And so, a common, generic test of this type would be:
 For example: an actual test method from an integration test class.
 ![](images/integ_test.png)
 
+***
+
+### Running Automated Tests:
+In order to run the automated tests, we again recommend using IntelliJ for that, since running JUnit unit tests is a very simple and intuitive, maven integrated process, as described [here](https://dzone.com/articles/unit-testing-w-junit-using-maven-and-intellij-pt1).
+
+### Which Tests To Run And How:
+Some of the automated tests are unit tests, as stated, and some have dependencies (DAO tests and integration tests) - the live MySQL database.
+
+Its not possible to fulfill these dependencies when building and testing the project in the CI platform, and its not wise. So, the tests with dependencies are to be ignored when uploading them GitHub (and subsequently to Travis CI).
+
+Tests are defined as 'ignored' by annotating them in the code (the entire test class or each individual test method) with the @Ignore annotation.
+
+All other tests are okay to run since they dont have dependencies.
+
+And still, the DAO and integration tests are okay for running locally, with a database live.
+
+So, in order to run these tests, just create a database locally, as explained [here]() and run these tests as you would the other tests with no dependencies.
+
+***
+
+### About Maven
+Maven is a build tool for Java and is used to build the Cognitivity Application.
+
+Maven also offers a way to test our project in a convenient fashion from within intelliJ or from the command line. Since the CI platform builds and tests the project with a specific Code Coverage tool called [Cobertura](http://cobertura.github.io/cobertura/), it is highly recommended to test the project by using the following maven command:
+
+mvn clean cobertura:cobertura
+
+The command output is as follows:![](images/cobertura.png)
+
+***
+
 ### References
 * [Unit Testing](https://en.wikipedia.org/wiki/Unit_testing)
 * [Integration Testing](https://en.wikipedia.org/wiki/Integration_testing)
