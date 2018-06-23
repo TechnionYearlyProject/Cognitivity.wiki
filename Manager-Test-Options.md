@@ -1,6 +1,6 @@
 The manager is provided with various options to effectively manage and control the existing tests in the platform.
 
-![](images/testpage_options.PNG)
+![testsListOptions](images/testpage_options.PNG)
 
 ### Delete
 
@@ -25,7 +25,7 @@ Creates an independent duplication of the test and allows the manager to avoid u
 Allows the manager to see all the collected answers from different subjects.
 More specifically it will provide the test manager with the following information:
 
-![](images/answers_results.PNG)
+![results_fields](images/answers_results.PNG)
 
 ### Link
 
