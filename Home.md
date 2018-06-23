@@ -9,7 +9,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Cognitive Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test---Structure,-Logic-And-UI)
 * [Test Block](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Block---Structure,-Logic-And-UI)
 * [Test Questions](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Question---Structure,-Logic-And-UI)
-* [Time Measuring]() - fill in by ben
+* [Time Measuring](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Time-Measuring/_edit)
 * [Distractions]() - fill in by ben
 
 ## Different Users
