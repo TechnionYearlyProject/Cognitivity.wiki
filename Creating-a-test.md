@@ -4,6 +4,8 @@ When creating a test the manager _must_ provide a unique name for the test.
 
 Optional fields includes the name of the project the test belongs to, and different notes that might be specific for the test.
 
+![](images/test_related_information.PNG)
+
 ## Uploading features
 
 A manager can decide to _upload_  a test instead of creating it manually.
