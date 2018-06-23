@@ -11,6 +11,8 @@ The main goal in developing the system was to create it as much modular as possi
 3. The user added an enum value to TypeQuestion that describes the new type of question (search for the expression 
    'TypeQuestion.MyType Mark' in the file models/index.ts)
 
+Guidelines on how to develop a question component for a new question type can be found [here](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Guidelines-to-Implement-New-Question-Type-Components)
+
  After the user defined the view and the logic behind the new type of question, he would like to add the new type to the create-question component, to enable other users creating this kind of question to future tests. This guide is for understanding how integrating the creation of the new type with the create-question component.
 
 **What is the create-question component?**

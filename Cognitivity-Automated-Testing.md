@@ -69,7 +69,7 @@ All other tests are okay to run since they dont have dependencies.
 
 And still, the DAO and integration tests are okay for running locally, with a database live.
 
-So, in order to run these tests, just create a database locally, as explained [here]() and run these tests as you would the other tests with no dependencies.
+So, in order to run these tests, just create a database locally, as explained [here](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Database-Creation-and-Expansion) and run these tests as you would the other tests with no dependencies.
 
 ***
 

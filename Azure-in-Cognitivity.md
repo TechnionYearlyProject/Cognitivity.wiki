@@ -16,12 +16,12 @@ The website is deployed on a webapp service in Azure, as detailed [here](https:/
 The Backend is deployed on a webapp service in Azure, as detailed [here](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Backend-Deployment-to-Azure).
 
 ### Database Deployment:
-The database is deployed on a database for MySQL server service in Azure, as detailed [here]().
+The database is deployed on a database for MySQL server service in Azure, as detailed [here](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Database-Deployment).
 
 ***
 
 ## Email Service:
-The application offers a test-link-distribution service by email for the test manager, as explained [here]().
+The application offers a test-link-distribution service by email for the test manager, as explained [here](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Distribution).
 
 This service is hosted by a company called [SendGrid](https://sendgrid.com/), and we used it as a part of the resources that Azure offers us in the deal we have with them. So, the registration to this service was done via Azure, and we received the credentials for a SendGrid account and used it in our application in order to send the test link invitations by email to potential subjects.
 
