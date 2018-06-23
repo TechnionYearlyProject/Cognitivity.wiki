@@ -28,3 +28,7 @@ Using design patterns implemented by us.
 Following Spring MVC official documentation.
 
 * Coding standards for frontend team:
+Angular4 coding standards.
+Using event oriented programming for GUI events.
+Using OOP design.
+Using Angular CLI for creating code snippets.
