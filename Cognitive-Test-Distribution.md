@@ -5,7 +5,7 @@ In order for the test manager to distribute the test they created to subjects, t
 ![](images/link.png)
 * Choose the text file that has all the emails.
 ![Send To Subjects](images/choose_emails.png)
-* Click "Send Invitations" button.
+* Click "Send link to emails" button.
 
 The link arrive to the subjects emails.
 

@@ -30,3 +30,18 @@ More specifically it will provide the test manager with the following informatio
 ### Link
 
 Allows the manager to load a file containing email addresses, the test will be sent to all the subjects email addresses. 
+
+***
+
+## About Loading Test From File
+Another, very important, option the test manager has is the ability to load a test from an external file.
+
+The file will be of json format and will hold the basic information every test has.
+
+An example for the format of the file can be found among the test resources directory in the backend code/src subtree.
+
+### Unsupported features for loading a test from a file:
+Since this is a fast, though not very user friendly approach for adding a test to the system, some features, which require more visual aid, are not supported with this option. Though, these can be added later on by using the edit test option. The following features are not supported:
+* Adding an image distraction.
+* Adding a timing distraction.
+* Controlling the time for every answer.
