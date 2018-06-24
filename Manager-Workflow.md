@@ -76,3 +76,44 @@ And the question will render to (if we give n=9):
 
 [[images/manager_workflow_16.1.PNG]]
 
+3. Multiple choice question:
+
+This types gives a set of answers to the subject. Answers can be arranged in three ways:
+[[images/manager_workflow_8.PNG]]
+
+In horizontal and vertical arrangement, answers configuration is identical, but in matrix is different.
+Configuring a non-matrix answer is as follows:
+
+[[images/manager_workflow_9.PNG]]
+
+1. Choosing a correct answer (optional)
+2. Moving answers up (like blocks)
+3. Moving answers down (like blocks)
+4. Deleting an answer
+5. Editing an answer
+6. Adding a new answer
+
+Configuring a matrix answer is as follows:
+
+Can be a 2x2:
+[[images/manager_workflow_13.PNG]]
+
+Or 3x3:
+[[images/manager_workflow_14.PNG]]
+
+A horizontal multichoice question will look like this:
+
+[[images/manager_workflow_11.PNG]]
+
+A vertical multichoice question will look like this:
+
+[[images/manager_workflow_12.PNG]]
+
+a matrix 2x2 question will look like this:
+
+[[images/manager_workflow_13.1.PNG]]
+
+a matrix 3x3 question will look like this:
+
+[[images/manager_workflow_14.1.PNG]]
+
