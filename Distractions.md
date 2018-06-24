@@ -11,6 +11,8 @@ When the timer's countdown ends - the question will be automatically skipped.
 
 This feature allows the test manager to test the subject's reactions and answers under stress, which is very useful when processing the cognitive results.
 
+![Adding a timing distraction](images/time_dist.png)
+
 
 ***
 
@@ -21,3 +23,5 @@ After creating a question, the creator can add an image from a list of saved ima
 
 
 Note! Deleting an image is not currently supported, since this is usually a static set of images. The research usually will use a closed and small set of distractive images, which the manager can define (by adding), but not remove. If one wants to delete an image, they should contact the developers.
+
+![Adding an image distraction](images/image_dist.png)
