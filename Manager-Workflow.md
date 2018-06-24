@@ -130,3 +130,84 @@ Here you add new answers. They will appear in the drop down list above the text 
 We can see them if we expand the drop down list:
 
 [[images/manager_workflow_17.2.PNG]]
+
+When we press an answer, it will show the following:
+
+[[images/manager_workflow_17.3.PNG]]
+
+marking an answer as correct, moving it up or down, deleting and editing is the same as multichoice. When we press `Add Secondary Question` the following will appear:
+
+[[images/manager_workflow_17.4.PNG]]
+
+It is **exactly** like adding a multiple choice answers:
+
+[[images/manager_workflow_17.5.PNG]]
+
+but will render it as a drop down list
+
+[[images/manager_workflow_17.7.PNG]]
+
+[[images/manager_workflow_17.8.PNG]]
+
+Then, one can edit the secondary question by pressing `View Secondary Question`.
+
+How it looks to the subject:
+
+[[images/manager_workflow_17.9.png]]
+
+[[images/manager_workflow_17.10.png]]
+
+### Adding an image distraction 
+When finishing to add a question, the question list inside a block will contain components like this:
+
+[[images/manager_workflow_10.PNG]]
+
+1. Moving question up (like a block)
+2. Moving question down (like a block)
+3. View the question, as how the subject will see it
+4. Delete the question
+5. Edit the question - will open a dialog identical to creating a question, just with the properties of the question.
+6. Uploading a distraction image - With this feature we can upload a picture to be shown with the question.
+In order to upload an image, just press the `Upload distraction image`, and the following dialog will pop up:
+
+[[images/manager_workflow_18.png]]
+
+Just choose a file from your computer and click `Upload Image`.
+
+## Importing a block
+Most of the time we will have existing blocks which we would like to modify. For that, we have the "Import Block" feature.
+We can select from any test a block we would like to use, then load it to our new test.
+
+When we press the `Import block` button, the following dialog will appear:
+[[images/manager_workflow_19.png]]
+
+This will show the list of tests that the current manager has created. When we press on a test, it will load the list of blocks:
+
+[[images/manager_workflow_20.png]]
+
+When we press on a block, it will load it to the new test, just like when creating a new block, but with questions inside it.
+
+## Uploading a test
+
+When we press `Upload a test` button, the following dialog will appear:
+
+[[images/manager_workflow_27.png]]
+
+There, we will upload a `.json` file. An example for one can be found [here](https://github.com/TechnionYearlyProject/Cognitivity/blob/master/code/src/test/resources/test1.json)
+
+# Controlling the test list:
+After we created a test and submitted it, 
+[[images/manager_workflow_22.png]]
+
+1. Delete a test
+2. Preview a test
+3. Edit a test - same as creating a test, but loads the page with existing data of the test.
+4. Copying a test
+5. Viewing Results
+6. Sending links of the test to subjects for answering.
+
+## Preview a test
+
+This feature will help the manager to view how the subject will see the test. After pressing the `Preview` button, the website will redirect to a new page like this:
+
+[[images/manager_workflow_23.png]]
