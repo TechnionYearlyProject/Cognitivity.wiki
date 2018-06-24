@@ -43,6 +43,12 @@ This window is used to enter properties for a question.
 3. Question Types - Types of questions we support, or other developers added.
 4. Submit question - Adding it to the question list inside a block
 
+The manager can also toggle randomization of a block - this means the questions will be in randomized order or not
+
+[[images/manager_workflow_28.png]]
+
+[[images/manager_workflow_29.png]]
+
 ### Question types
 [[images/manager_workflow_5.PNG]]
 > Before we explain the different types, when a type was chosen, a new drop down list will appear.
@@ -211,3 +217,24 @@ After we created a test and submitted it,
 This feature will help the manager to view how the subject will see the test. After pressing the `Preview` button, the website will redirect to a new page like this:
 
 [[images/manager_workflow_23.png]]
+
+## Copying a test
+
+This feature will make an exact copy of a selected test, but with a different name. Pressing `Copy` button will show the following prompt:
+
+[[images/manager_workflow_24.png]]
+
+There a new name for the copy will be entered.
+
+## Viewing Results
+
+Pressing the `Results` button will load the answers for the selected test
+
+[[images/manager_workflow_26.png]]
+
+## Sending links
+
+[[images/manager_workflow_25.png]]
+
+The file must have one email in each line, with no separators.
+
