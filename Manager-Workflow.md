@@ -36,3 +36,31 @@ After pressing `create new block`, the app will generate a new component, called
 
 Inside a block, the manager wil press the `create new question` button. It will open the following window:
 [[images/manager_workflow_4.PNG]]
+
+This window is used to enter properties for a question.
+1. Question text - What the manager wants to ask.
+2. Distractions - The manager can add a time distraction ( Timer that shows remaining time for the question - number of seconds in the picture) and an image distraction (will be described later)
+3. Question Types - Types of questions we support, or other developers added.
+4. Submit question - Adding it to the question list inside a block
+
+### Question types
+[[images/manager_workflow_5.PNG]]
+> Before we explain the different types, when a type was chosen, a new drop down list will appear.
+> This list eight different positions for the question text position:
+>
+>[[images/manager_workflow_6.PNG]]
+>
+> These positions are relative to the answer position. For example, if we choose `upper right` the question will be in the upper right corner in the question space. If we choose `bottom middle`, the question text will be right below the answer position.
+> It is valid for every type of question except for drill down.
+
+We currently support four types of questions:
+1. Open text question
+
+It has the most simple configuration - the manager can add a correct answer for it, and it's optional.
+[[images/manager_workflow_7.PNG]]
+
+And the question will render to:
+
+[[images/manager_workflow_15.PNG]]
+
+(The question is an example, input by the manager)
