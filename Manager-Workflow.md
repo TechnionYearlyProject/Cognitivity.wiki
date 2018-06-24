@@ -64,3 +64,15 @@ And the question will render to:
 [[images/manager_workflow_15.PNG]]
 
 (The question is an example, input by the manager)
+
+2. Rate question:
+
+This question type will have a list of numbers from 1 to n (n is the input by the manager, can be at most 15).
+[[images/manager_workflow_16.PNG]]
+
+Using `+` and `-` to increase or decrease the number n.
+
+And the question will render to (if we give n=9):
+
+[[images/manager_workflow_16.1.PNG]]
+
