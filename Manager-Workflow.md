@@ -117,3 +117,16 @@ a matrix 3x3 question will look like this:
 
 [[images/manager_workflow_14.1.PNG]]
 
+4. Drill down question:
+
+This question is like a multichoice - you can select only one answer, but an answer may contain a sub question which is a multichoice.
+
+It is configured as follows:
+
+[[images/manager_workflow_17.1.PNG]]
+
+Here you add new answers. They will appear in the drop down list above the text box. Suppose we added two answers, 'yes' and 'no'.
+
+We can see them if we expand the drop down list:
+
+[[images/manager_workflow_17.2.PNG]]
