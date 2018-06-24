@@ -1,0 +1,132 @@
+Here we will describe the main workflow for the test manager.
+
+## Main Window
+[[images/manager_workflow_1.PNG]]
+
+This window will be shown when the user has logged in, and he has no tests in his possesion.
+To create a test, he will need to press the `here` button, which will begin the process of test creation.
+
+## Creating a New Test
+[[images/manager_workflow_2.PNG]]
+
+In this page a new test will be created.
+1. `Go to dashboard` button- will cancel the creation and go back to the test list.
+2. Identifiers of the test:
+>  * title - the name of the test
+>  * project name - a name for a test group to which the test will belong (used for filtering, will be explained later)
+>  * notes - a text describing the test's purpose.
+
+3. Adding a new block
+4. Importing a block
+5. Uploading a test from a file
+6. Saving the test to database
+
+## Adding a new block
+[[images/manager_workflow_3.PNG]]
+
+After pressing `create new block`, the app will generate a new component, called 'block'. In this picture, two blocks are shown.
+1. `Delete block` will delete the block.
+2. pressing the 'up arrow' will move the block to a higher position (will switch with the block above it) or will do nothing if the block is first.
+3. pressing the 'down arrow' will move the block to a lower position (will switch with the block below it) or will do nothing if the block is last.
+4. Tag - is used to find blocks which we want to import when creating a new test. For example, if a block consists of animal related questions, the manager can add "Animals" tag to the block. Upon creating a new test, if it is desired to have the same animal related block, the manager can easily find it with the tag.
+5. Expanding and collapsing a block - pressing it will expand or collapse the question list inside it, explained later in Block Structure 
+
+[[images/manager_workflow_3.1.PNG]]
+## Adding a new question
+
+Inside a block, the manager wil press the `create new question` button. It will open the following window:
+[[images/manager_workflow_4.PNG]]
+
+This window is used to enter properties for a question.
+1. Question text - What the manager wants to ask.
+2. Distractions - The manager can add a time distraction ( Timer that shows remaining time for the question - number of seconds in the picture) and an image distraction (will be described later)
+3. Question Types - Types of questions we support, or other developers added.
+4. Submit question - Adding it to the question list inside a block
+
+### Question types
+[[images/manager_workflow_5.PNG]]
+> Before we explain the different types, when a type was chosen, a new drop down list will appear.
+> This list eight different positions for the question text position:
+>
+>[[images/manager_workflow_6.PNG]]
+>
+> These positions are relative to the answer position. For example, if we choose `upper right` the question will be in the upper right corner in the question space. If we choose `bottom middle`, the question text will be right below the answer position.
+> It is valid for every type of question except for drill down.
+
+We currently support four types of questions:
+1. Open text question
+
+It has the most simple configuration - the manager can add a correct answer for it, and it's optional.
+[[images/manager_workflow_7.PNG]]
+
+And the question will render to:
+
+[[images/manager_workflow_15.PNG]]
+
+(The question is an example, input by the manager)
+
+2. Rate question:
+
+This question type will have a list of numbers from 1 to n (n is the input by the manager, can be at most 15).
+[[images/manager_workflow_16.PNG]]
+
+Using `+` and `-` to increase or decrease the number n.
+
+And the question will render to (if we give n=9):
+
+[[images/manager_workflow_16.1.PNG]]
+
+3. Multiple choice question:
+
+This types gives a set of answers to the subject. Answers can be arranged in three ways:
+[[images/manager_workflow_8.PNG]]
+
+In horizontal and vertical arrangement, answers configuration is identical, but in matrix is different.
+Configuring a non-matrix answer is as follows:
+
+[[images/manager_workflow_9.PNG]]
+
+1. Choosing a correct answer (optional)
+2. Moving answers up (like blocks)
+3. Moving answers down (like blocks)
+4. Deleting an answer
+5. Editing an answer
+6. Adding a new answer
+
+Configuring a matrix answer is as follows:
+
+Can be a 2x2:
+[[images/manager_workflow_13.PNG]]
+
+Or 3x3:
+[[images/manager_workflow_14.PNG]]
+
+A horizontal multichoice question will look like this:
+
+[[images/manager_workflow_11.PNG]]
+
+A vertical multichoice question will look like this:
+
+[[images/manager_workflow_12.PNG]]
+
+a matrix 2x2 question will look like this:
+
+[[images/manager_workflow_13.1.PNG]]
+
+a matrix 3x3 question will look like this:
+
+[[images/manager_workflow_14.1.PNG]]
+
+4. Drill down question:
+
+This question is like a multichoice - you can select only one answer, but an answer may contain a sub question which is a multichoice.
+
+It is configured as follows:
+
+[[images/manager_workflow_17.1.PNG]]
+
+Here you add new answers. They will appear in the drop down list above the text box. Suppose we added two answers, 'yes' and 'no'.
+
+We can see them if we expand the drop down list:
+
+[[images/manager_workflow_17.2.PNG]]
