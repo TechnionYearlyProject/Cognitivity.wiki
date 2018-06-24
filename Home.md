@@ -23,6 +23,7 @@ Welcome to the Cognitivity wiki! Here you will find theoretical discussions, a u
 * [Creating a Test](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Creating-a-test)
 * [Manager Test Options](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Manager-Test-Options)
 * [Test Distribution](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Cognitive-Test-Distribution)
+* [Test Manager Workflow](https://github.com/TechnionYearlyProject/Cognitivity/wiki/Manager-Workflow)
 
 
 ## Developer Manual
