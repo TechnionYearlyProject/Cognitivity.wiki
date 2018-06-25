@@ -4,8 +4,8 @@ In order for the test manager to distribute the test they created to subjects, t
 * Second, in the dashboard, click on the Link button (on the right) for the test you want to distribute:
 ![](images/link.png)
 * Choose the text file that has all the emails.
-![Send To Subjects]() - add "send to emails" picture link
-* Click "Send Invitations" button.
+![Send To Subjects](images/choose_emails.png)
+* Click "Send link to emails" button.
 
 The link arrive to the subjects emails.
 
